@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dark Business</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #0d0d0d;
+    color: #eaeaea;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    background: #111;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    color: #00ffcc;
+}
+
+nav a {
+    color: #aaa;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #00ffcc;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: radial-gradient(circle at top, #1a1a1a, #000);
+}
+
+.hero h2 {
+    font-size: 42px;
+}
+
+.hero p {
+    color: #bbb;
+}
+
+.hero button {
+    margin-top: 20px;
+    padding: 14px 30px;
+    background: #00ffcc;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* SECTION */
+.section {
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #161616;
+    padding: 25px;
+    border-radius: 15px;
+    transition: 0.3s;
+    border: 1px solid #222;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #00ffcc;
+}
+
+/* ABOUT */
+.about {
+    text-align: center;
+    color: #aaa;
+}
+
+/* CONTACT */
+.contact input, .contact textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    background: #111;
+    border: 1px solid #333;
+    color: white;
+    border-radius: 8px;
+}
+
+.contact button {
+    background: #00ffcc;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: #666;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>MY BUSINESS</h1>
+    <nav>
+        <a href="#">Услуги</a>
+        <a href="#">О нас</a>
+        <a href="#">Контакты</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Премиум услуги для клиентов</h2>
+    <p>Работаем быстро, качественно и без лишних слов</p>
+    <button onclick="scrollToContact()">Связаться</button>
+</section>
+
+<section class="section">
+    <h2>Наши услуги</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Услуга 1</h3>
+            <p>Краткое описание услуги</p>
+        </div>
+
+        <div class="card">
+            <h3>Услуга 2</h3>
+            <p>Описание второй услуги</p>
+        </div>
+
+        <div class="card">
+            <h3>Услуга 3</h3>
+            <p>Описание третьей услуги</p>
+        </div>
+    </div>
+</section>
+
+<section class="section about">
+    <h2>О нас</h2>
+    <p>Мы — команда, которая делает результат. Опыт, скорость и качество — наш стандарт.</p>
+</section>
+
+<section class="section contact" id="contact">
+    <h2>Связаться</h2>
+
+    <input type="text" placeholder="Имя">
+    <input type="email" placeholder="Email">
+    <textarea placeholder="Сообщение"></textarea>
+
+    <button>Отправить</button>
+
+    <p>Telegram: @yourtag</p>
+    <p>Телефон: +380...</p>
+</section>
+
+<footer>
+    © 2026 MY BUSINESS
+</footer>
+
+<script>
+function scrollToContact() {
+    document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+}
+</script>
+
+</body>
+</html>
